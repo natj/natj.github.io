@@ -1,8 +1,4 @@
-_site
+_site/
+.jekyll-cache/
 .DS_Store
-*.sublime-project
-*.sublime-workspace
-codekit-config.json
-node_modules
-_asset_bundler_cache
-.sass-cache
+pages/publications_citation_metrics.json
