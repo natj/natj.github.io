@@ -104,7 +104,7 @@ I am the Vice-chair (with Prof. F. Fiuza) of [EXPAND](https://expand-plasma.eu/)
 
 ### PhD students
 [Ethan van Woerkom](https://www.ethanvanwoerkom.com/) (2024-) \\
-Sofia Blomqvist (2024-) \\
+Sofia Blomqvist (2024-, co-supervisor Prof. Vuorinen) \\
 Olavi Kiuru (2025-, co-supervisor Prof. Vuorinen) \\
 Vertti Linho (2025-, co-supervisor Prof. Osmane) \\
 [Miro Palmu](https://miropalmu.github.io/homepage) (2026-, co-supervisor J. Enkovaara, CSC) \\
