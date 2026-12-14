@@ -75,6 +75,7 @@ PAP354 Space and Astrophysical Plasma Turbulence
 
 FYS2046 Theoretical Astrophysics I (Astrofysiikan peruskurssi I, in Finnish) 
 - [2026/Spring](https://studies.helsinki.fi/courses/course-implementation/hy-opt-cur-2526-99b5470d-6fe1-4e46-88cb-9383314e82cc) 
+- [lecture notes](files/api.pdf) (v1.14; updated 23.2.2026)
 
 FYS2054 Stellar Structure and Evolution (Tähtien rakenne ja kehitys,  in Finnish) 
 - [2025/Spring](https://studies.helsinki.fi/courses/course-implementation/hy-opt-cur-2425-de66df27-1c6d-4b07-8b18-d4cc4525c6f1), [2027/Spring](https://studies.helsinki.fi/courses/course-implementation/hy-opt-cur-2627-de66df27-1c6d-4b07-8b18-d4cc4525c6f1)
