@@ -112,7 +112,7 @@ Emil Issakainen (2026-, co-supervisor Dr. Salmi) \\
 Tua Iho (2026-, co-supervisor Dr. Salmi)
 
 ### Researchers & Postdocs
-[Academy Fellow Tuomo Salmi](https://thjsal.github.io) (University of Helsinki) \\
+[Academy Fellow Tuomo Salmi](https://thjsal.github.io) (2024-) \\
 [Dr. Yuanhong Qu](https://yuanhongqu.github.io/) (2026-) \\
 [Dr. Vadzim Krautsou](https://vakrau.com/) (2026-) \\
 Dr. Anna Chashkina (2026-)
