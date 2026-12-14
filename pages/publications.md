@@ -17,16 +17,12 @@ lecture notes, PAP354, University of Helsinki [\[PDF\]](/files/turb.pdf)
 ### Submitted
 
 1. Sarjomaa, V., & **Nättilä, J.** (2026), \\
-*Monte Carlo sampling of first-order QED processes in laser and pulsar plasmas* \\
+*Monte Carlo sampling of first-order QED processes in laser and pulsar plasmas*, \\
 submitted to PRE [\[arXiv:2609.29325\]](https://arxiv.org/pdf/2609.29325)
 
 1. **Nättilä, J.**, & Salmi, T. (2026), \\
 *Pair Discharges and Radio Emission from Pulsar Magnetospheres*, \\
 submitted to The Open Journal of Astrophysics [\[arXiv:2608.21920\]](https://arxiv.org/pdf/2608.21920)
-
-1. Salmi, T., & **Nättilä, J.** (2026), \\
-*Pair Discharges and Radio Emission from Millisecond-Pulsar and White-Dwarf Magnetospheres*, \\
-submitted to The Astrophysical Journal Letters [\[arXiv:2608.22027\]](https://arxiv.org/pdf/2608.22027)
 
 1. Kiuru, O., **Nättilä, J.**, Paatelainen, R., & Vuorinen, A. (2026), \\
 *QED cross sections in strong magnetic fields*, \\
@@ -34,6 +30,10 @@ submitted to Physical Review Letters [\[arXiv:2603.25491\]](https://arxiv.org/pd
 {: reversed="reversed" start="51"}
 
 ### Peer-reviewed
+
+1. Salmi, T., & **Nättilä, J.** (2026), \\
+*Pair Discharges and Radio Emission from Millisecond-Pulsar and White-Dwarf Magnetospheres*, \\
+The Astrophysical Journal Letters, 1013, L17 [\[Publisher\]](https://doi.org/10.3847/2041-8213/aec000) [\[arXiv:2608.22027\]](https://arxiv.org/pdf/2608.22027)
 
 1. Qu, Y., **Nättilä, J.**, & Sironi, L. (2026), \\
 *Spectral and Polarization Properties of Coherent Radio Emission from Relativistic Magnetized Pair Plasma Shocks*, \\

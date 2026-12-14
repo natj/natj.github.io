@@ -2,3 +2,4 @@ _site/
 .jekyll-cache/
 .DS_Store
 pages/publications_citation_metrics.json
+refs/

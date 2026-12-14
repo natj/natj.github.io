@@ -3,4 +3,4 @@ theme: null               # no GitHub Pages theme; _layouts/default.html is the 
 defaults:
   - scope: { path: "" }
     values: { layout: default }
-exclude: [prototypes, Gemfile, Gemfile.lock]
+exclude: [prototypes, refs, Gemfile, Gemfile.lock]

@@ -37,7 +37,8 @@ Socials:
 [**Publications**](pages/publications.html)
 (see also [ADS](https://scixplorer.org/search?p=1&q=author%3A%22nattila%22&sort=score+desc&sort=date+desc&d=astrophysics),
 [Inspire-hep](https://inspirehep.net/authors/1666160?ui-citation-summary=true),
-[Google Scholar](https://scholar.google.com/citations?user=d1fD9oYAAAAJ&hl=en))
+[Google Scholar](https://scholar.google.com/citations?user=d1fD9oYAAAAJ&hl=en)),
+[publications per projects](pages/group_publications.html)
 
 [**Open source software**: GitHub/hel-astro-lab](https://github.com/hel-astro-lab)
 

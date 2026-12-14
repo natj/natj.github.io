@@ -30,6 +30,13 @@ tbody + tbody { border-top: 1px solid #000; }
 h2:first-child { margin-top: 0; }
 table.cols td { padding: 0.5em 0.8em; }  /* same in every column cell, so text lines up whether or not it is grey */
 .greybox { background: #f2f2f2; }
+/* group publications: one equal-width column per project; a paper funded by several spans their columns */
+table.funding { width: 100%; table-layout: fixed; font-size: 0.85em; margin-bottom: 1em; border-style: hidden; }  /* hidden: no outer frame, inner lines stay */
+table.funding th, table.funding td { border: solid #ccc; border-width: 0 1px; padding: 0.3em 0.6em; }  /* column lines only */
+table.funding td p { margin: 0; }
+table.funding th:first-child { width: 2em; }  /* paper-number column, numbered by hand bottom to top */
+table.funding td:first-child { text-align: right; }
+table.funding.shaded td:not(:empty):not(:first-child) { background: #f7f7f7; }  /* every paper cell (not the number column); lighter than the greybox header */
 /* image gallery: as many tiles per row as fit (each at least 9em wide); every teaser is shown
    at 3:4 (the shape of a journal cover), other shapes are cropped to fill it */
 .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(9em, 1fr)); gap: 1em; }
